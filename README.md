@@ -2,7 +2,7 @@
 
 A visually striking, desktop-first portfolio template designed for developers and creatives. This project showcases high-end UI trends including glassmorphism, sophisticated scroll-triggered animations, and a seamless theme-switching architecture.
 
-Live Demo: [https://howardmakhalima.pages.dev](https://howardmakhalima.pages.dev)
+Live Demo: [https://portfolio-design-1.pages.dev/](https://portfolio-design-1.pages.dev/)
 
 Standout Features
 
